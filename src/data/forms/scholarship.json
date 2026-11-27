@@ -1,0 +1,313 @@
+{
+  "titleEn": "Scholarship application",
+  "titleHi": "छात्रवृत्ति आवेदन",
+  "fields": [
+    {
+      "id": "full-name",
+      "labelEn": "Full name as on marksheet",
+      "labelHi": "अंकपत्र के अनुसार पूरा नाम",
+      "type": "text",
+      "explanationEn": "Enter your full name exactly as it appears on your Class 12 marksheet, including any middle name.",
+      "explanationHi": "अपना पूरा नाम ठीक वैसे लिखें जैसे वह 12वीं की अंकतालिका में है। अगर बीच का नाम है, तो उसे भी लिखें।",
+      "example": "Aarohi Verma",
+      "commonMistakes": [
+        "Using a nickname or leaving out a middle name."
+      ],
+      "commonMistakesHi": [
+        "घर का नाम लिखना या बीच का नाम छोड़ देना।"
+      ],
+      "documentsNeeded": [
+        "Class 12 marksheet"
+      ],
+      "documentsNeededHi": [
+        "12वीं की अंकतालिका"
+      ],
+      "required": true,
+      "exampleHi": "आरोही वर्मा"
+    },
+    {
+      "id": "father-name",
+      "labelEn": "Father’s name",
+      "labelHi": "पिता का नाम",
+      "type": "text",
+      "explanationEn": "Copy your father’s full name from the school record used for your application.",
+      "explanationHi": "अपने पिता का पूरा नाम उसी तरह लिखें जैसे वह आवेदन में इस्तेमाल होने वाले स्कूल के रिकॉर्ड में है।",
+      "example": "Rohan Verma",
+      "commonMistakes": [
+        "Adding a title such as Mr. or using initials that aren’t in the record."
+      ],
+      "commonMistakesHi": [
+        "रिकॉर्ड में न होने पर भी नाम के आगे श्री लगाना या छोटे अक्षरों में नाम लिखना।"
+      ],
+      "documentsNeeded": [
+        "School record or marksheet"
+      ],
+      "documentsNeededHi": [
+        "स्कूल का रिकॉर्ड या अंकतालिका"
+      ],
+      "required": true,
+      "exampleHi": "रोहन वर्मा"
+    },
+    {
+      "id": "birth-date",
+      "labelEn": "Date of birth",
+      "labelHi": "जन्म तिथि",
+      "type": "date",
+      "explanationEn": "Use the date of birth on your school record or birth certificate.",
+      "explanationHi": "स्कूल के रिकॉर्ड या जन्म प्रमाणपत्र में दर्ज जन्म तिथि लिखें।",
+      "example": "14 June 2007",
+      "commonMistakes": [
+        "Swapping the day and month."
+      ],
+      "commonMistakesHi": [
+        "दिन और महीने की जगह बदल देना।"
+      ],
+      "documentsNeeded": [
+        "Birth certificate or school record"
+      ],
+      "documentsNeededHi": [
+        "जन्म प्रमाणपत्र या स्कूल का रिकॉर्ड"
+      ],
+      "required": true,
+      "exampleHi": "14 जून 2007"
+    },
+    {
+      "id": "category",
+      "labelEn": "Category",
+      "labelHi": "श्रेणी",
+      "type": "select",
+      "explanationEn": "Select the application category that applies to you. Check the scholarship’s official eligibility rules.",
+      "explanationHi": "आवेदन में अपनी श्रेणी चुनें। छात्रवृत्ति की पात्रता के आधिकारिक नियम देखें।",
+      "example": "General",
+      "commonMistakes": [
+        "Choosing a category without checking the required proof."
+      ],
+      "commonMistakesHi": [
+        "ज़रूरी प्रमाण देखे बिना श्रेणी चुनना।"
+      ],
+      "documentsNeeded": [
+        "Category certificate, if applicable"
+      ],
+      "documentsNeededHi": [
+        "श्रेणी प्रमाणपत्र, यदि लागू हो"
+      ],
+      "required": true,
+      "exampleHi": "सामान्य",
+      "options": [
+        {
+          "value": "general",
+          "labelEn": "General",
+          "labelHi": "सामान्य"
+        },
+        {
+          "value": "obc",
+          "labelEn": "OBC",
+          "labelHi": "ओबीसी"
+        },
+        {
+          "value": "sc",
+          "labelEn": "SC",
+          "labelHi": "एससी"
+        },
+        {
+          "value": "st",
+          "labelEn": "ST",
+          "labelHi": "एसटी"
+        },
+        {
+          "value": "ews",
+          "labelEn": "EWS",
+          "labelHi": "ईडब्ल्यूएस"
+        }
+      ]
+    },
+    {
+      "id": "family-income",
+      "labelEn": "Annual family income",
+      "labelHi": "परिवार की सालाना आय",
+      "type": "number",
+      "explanationEn": "Enter the total income for your family for one year, in rupees, using the amount on your income certificate.",
+      "explanationHi": "आय प्रमाणपत्र के अनुसार पूरे परिवार की एक साल की कुल आय रुपये में लिखें।",
+      "example": "₹2,40,000",
+      "commonMistakes": [
+        "Entering monthly income instead of yearly income."
+      ],
+      "commonMistakesHi": [
+        "सालाना आय की जगह महीने की आय लिखना।"
+      ],
+      "documentsNeeded": [
+        "Family income certificate"
+      ],
+      "documentsNeededHi": [
+        "पारिवारिक आय प्रमाणपत्र"
+      ],
+      "required": true,
+      "min": 0
+    },
+    {
+      "id": "class-12",
+      "labelEn": "Class 12 percentage",
+      "labelHi": "12वीं का प्रतिशत",
+      "type": "number",
+      "explanationEn": "Enter your Class 12 percentage as a number from 0 to 100. If the marksheet uses grades, check the official conversion rules.",
+      "explanationHi": "12वीं का प्रतिशत 0 से 100 के बीच लिखें। अंकतालिका में ग्रेड हैं, तो उन्हें प्रतिशत में बदलने का आधिकारिक नियम देखें।",
+      "example": "86.4%",
+      "commonMistakes": [
+        "Entering total marks or a CGPA as the percentage."
+      ],
+      "commonMistakesHi": [
+        "प्रतिशत की जगह कुल अंक या सीजीपीए लिखना।"
+      ],
+      "documentsNeeded": [
+        "Class 12 marksheet"
+      ],
+      "documentsNeededHi": [
+        "12वीं की अंकतालिका"
+      ],
+      "required": true,
+      "min": 0,
+      "max": 100
+    },
+    {
+      "id": "course",
+      "labelEn": "Course applied for",
+      "labelHi": "जिस पाठ्यक्रम के लिए आवेदन किया है",
+      "type": "text",
+      "explanationEn": "Enter the full name of the course you listed on your admission application.",
+      "explanationHi": "प्रवेश के आवेदन में दिया गया पाठ्यक्रम का पूरा नाम लिखें।",
+      "example": "B.Sc. in Mathematics",
+      "commonMistakes": [
+        "Writing just the department or leaving out the subject."
+      ],
+      "commonMistakesHi": [
+        "सिर्फ़ विभाग लिखना या विषय छोड़ देना।"
+      ],
+      "documentsNeeded": [
+        "Admission letter or application receipt"
+      ],
+      "documentsNeededHi": [
+        "प्रवेश पत्र या आवेदन की रसीद"
+      ],
+      "required": true,
+      "exampleHi": "गणित में बी.एससी."
+    },
+    {
+      "id": "institute",
+      "labelEn": "Institute name",
+      "labelHi": "संस्थान का नाम",
+      "type": "text",
+      "explanationEn": "Copy the full name of your college or institute from your admission letter.",
+      "explanationHi": "प्रवेश पत्र से अपने कॉलेज या संस्थान का पूरा नाम लिखें।",
+      "example": "Demo Valley College",
+      "commonMistakes": [
+        "Using the college nickname or the university name by itself."
+      ],
+      "commonMistakesHi": [
+        "कॉलेज का प्रचलित छोटा नाम या सिर्फ़ विश्वविद्यालय का नाम लिखना।"
+      ],
+      "documentsNeeded": [
+        "Admission letter"
+      ],
+      "documentsNeededHi": [
+        "प्रवेश पत्र"
+      ],
+      "required": true,
+      "exampleHi": "डेमो वैली कॉलेज"
+    },
+    {
+      "id": "bank-holder",
+      "labelEn": "Bank account holder name",
+      "labelHi": "बैंक खाताधारक का नाम",
+      "type": "text",
+      "explanationEn": "Enter the account holder’s name exactly as printed on the passbook or bank statement. This may differ from the applicant’s name.",
+      "explanationHi": "खाताधारक का नाम पासबुक या बैंक स्टेटमेंट पर जैसा छपा है, ठीक वैसा लिखें। यह आवेदक के नाम से अलग हो सकता है।",
+      "example": "Aarohi Verma",
+      "commonMistakes": [
+        "Typing your own name without checking whose name is on the account."
+      ],
+      "commonMistakesHi": [
+        "खाता किसके नाम पर है, यह देखे बिना अपना नाम लिख देना।"
+      ],
+      "documentsNeeded": [
+        "Passbook or bank statement"
+      ],
+      "documentsNeededHi": [
+        "पासबुक या बैंक स्टेटमेंट"
+      ],
+      "required": true,
+      "exampleHi": "आरोही वर्मा"
+    },
+    {
+      "id": "ifsc",
+      "labelEn": "IFSC code",
+      "labelHi": "आईएफ़एससी कोड",
+      "type": "text",
+      "explanationEn": "Enter the 11-character IFSC printed in your passbook or bank records. It has four letters for the bank, then the digit 0, then six letters or digits for the branch. For example, the pattern is HDFC0XXXXXX. Check the exact branch code with your bank.",
+      "explanationHi": "पासबुक या बैंक रिकॉर्ड में दिया 11 अक्षरों और अंकों वाला आईएफ़एससी लिखें। पहले चार अक्षर बैंक के, फिर अंक 0, फिर शाखा के छह अक्षर या अंक होते हैं। उदाहरण के लिए ढाँचा HDFC0XXXXXX है। सही शाखा कोड बैंक से जाँचें।",
+      "example": "DEMO0ABC123",
+      "commonMistakes": [
+        "Using the letter O instead of the digit 0 in the fifth position.",
+        "Copying an IFSC from a different branch."
+      ],
+      "commonMistakesHi": [
+        "पाँचवें स्थान पर अंक 0 की जगह अक्षर O लिखना।",
+        "दूसरी शाखा का आईएफ़एससी लिखना।"
+      ],
+      "documentsNeeded": [
+        "Passbook or bank’s branch records"
+      ],
+      "documentsNeededHi": [
+        "पासबुक या बैंक की शाखा का रिकॉर्ड"
+      ],
+      "required": true
+    },
+    {
+      "id": "mobile",
+      "labelEn": "Mobile number",
+      "labelHi": "मोबाइल नंबर",
+      "type": "text",
+      "explanationEn": "Enter a 10-digit Indian mobile number beginning with 6, 7, 8, or 9. You can say digits one by one, type all 10 digits, or include +91.",
+      "explanationHi": "6, 7, 8 या 9 से शुरू होने वाला 10 अंकों का भारतीय मोबाइल नंबर लिखें। अंक एक-एक करके बोलें, 10 अंक टाइप करें, या +91 के साथ लिखें।",
+      "example": "9876543210",
+      "commonMistakes": [
+        "Including an extra digit after the 10-digit number.",
+        "Reading digits in groups that speech recognition turns into words."
+      ],
+      "commonMistakesHi": [
+        "10 अंकों के बाद एक और अंक जोड़ना।",
+        "अंकों को समूह में बोलना, जिन्हें आवाज़ पहचान शब्दों में बदल दे।"
+      ],
+      "documentsNeeded": [
+        "No document for this sample field"
+      ],
+      "documentsNeededHi": [
+        "इस नमूना फ़ील्ड के लिए कोई दस्तावेज़ नहीं"
+      ],
+      "required": true,
+      "inputMode": "numeric"
+    },
+    {
+      "id": "email",
+      "labelEn": "Email address",
+      "labelHi": "ईमेल पता",
+      "type": "text",
+      "explanationEn": "Enter an email address you can open to read messages about the application.",
+      "explanationHi": "ऐसा ईमेल पता लिखें जिसे खोलकर आप आवेदन के संदेश पढ़ सकें।",
+      "example": "aarohi@example.com",
+      "commonMistakes": [
+        "Misspelling the part after @ or adding a space."
+      ],
+      "commonMistakesHi": [
+        "@ के बाद गलत पता लिखना या बीच में खाली जगह छोड़ना।"
+      ],
+      "documentsNeeded": [
+        "No document for this sample field"
+      ],
+      "documentsNeededHi": [
+        "इस नमूना फ़ील्ड के लिए कोई दस्तावेज़ नहीं"
+      ],
+      "required": true,
+      "inputMode": "email"
+    }
+  ]
+}
